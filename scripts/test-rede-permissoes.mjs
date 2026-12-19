@@ -29,7 +29,7 @@ function rotas() {
 
 // ─── 1. Nenhuma rota da API fica sem permissão definida ────────────────
 // Públicas, e a rota que só existe nos testes do WhatsApp de mentira.
-const PUBLICAS = /^\/api\/(auth\/|health$|whatsapp\/webhook$|integrations\/google-calendar\/callback$|_teste\/)/;
+const PUBLICAS = /^\/api\/(auth\/|health$|whatsapp\/webhook$|integrations\/google-calendar\/callback$|integrations\/edp\/events$|_teste\/)/;
 const todas = rotas().filter((r) => r.split(' ')[1].startsWith('/api/'));
 const semRegra = todas.filter((r) => {
   const [m, p] = r.split(' ');
