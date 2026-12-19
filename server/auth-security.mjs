@@ -414,6 +414,7 @@ const PUBLIC_API_PATHS = new Set([
   '/api/auth/logout',
   '/api/whatsapp/webhook',
   '/api/integrations/google-calendar/callback',
+  '/api/integrations/edp/events',
 ]);
 
 export function requireAuthMiddleware(req, res, next) {
